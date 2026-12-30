@@ -4,7 +4,7 @@ Is your Intel Wi-Fi stuck at 144 Mbit/s on 5 GHz in Indonesia, while your phone 
 
 Intel's firmware allows only 20 MHz channels on 5 GHz in Indonesia, unless the laptop's BIOS says the newer rules are enabled. Some BIOSes never answer that question. This module answers it for them. The stock `iwlwifi` driver is not modified, and the card still uses Intel's own Indonesia profile.
 
-Result on a Huawei MDF-XX (BIOS 1.26) with an AX201, same access point and channel:
+Result on a Huawei MateBook D 14 (i5-1240P, model `MDF-XX`, BIOS 1.26) with an AX201, same access point and channel:
 
 | | Before | After |
 |---|---|---|
